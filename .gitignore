@@ -1,102 +1,53 @@
-# Byte-compiled / optimized / DLL files
+# Ignore Python cache files
 __pycache__/
 *.py[cod]
-*$py.class
 
-# C extensions
-*.so
-
-# Distribution / packaging
-.Python
-env/
+# Ignore virtual environment
 venv/
-ENV/
-env.bak/
-venv.bak/
-*.egg-info/
-*.egg
-dist/
-build/
 
-# Unit test / coverage reports
-htmlcov/
-.tox/
-.nox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-.hypothesis/
-.pytest_cache/
-
-# Translations
-*.mo
-*.pot
-
-# Django stuff:
-*.log
-local_settings.py
-db.sqlite3
-
-# Flask stuff:
-instance/
-.webassets-cache
-
-# Scrapy stuff:
-.scrapy
-
-# Sphinx documentation
-docs/_build/
-
-# PyBuilder
-.target/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# IPython
-profile_default/
-ipython_config.py
-
-# pyenv
-.python-version
-
-# pipenv
-pipfile.lock
-
-# poetry
-poetry.lock
-
-# PEP 582; used by e.g. github.com/David-OConnor/pyflow
-__pypackages__/
-
-# Celery stuff
-celerybeat-schedule
-
-# SageMath parsed files
-*.sage.py
-
-# Environments
-.env
-.env.*
-
-# mypy
-.mypy_cache/
-.dmypy.json
-
-# Pyre type checker
-.pyre/
-
-# pytype static type analyzer
-.pytype/
-
-# Cython debug symbols
-cython_debug/
-
-# SQL files
-*.sql
-
-# VS Code settings
+# Ignore IDE settings
+.idea/
 .vscode/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+
+# Ignore compiled files
+*.pyc
+*.pyo
+
+# Ignore database migrations
+sql/
+
+# Ignore static files
+app/static/
+
+# Ignore templates
+app/templates/
+
+# Ignore scripts not related to search
+scripts/
+
+# Ignore tests
+*.test.py
+test_*.py
+
+# Ignore other non-search-related files
+app/routes/
+app/services/
+app/models/
+!app/models/enums.py
+!app/models/doctor.py
+!app/models/appointment.py
+
+# Allow search-related files
+!app/routes/patient_routes.py
+!app/routes/doctor_routes.py
+!app/services/appointment_service.py
+!app/services/doctor_service.py
+!app/services/forms.py
